@@ -1,0 +1,31 @@
+Java Questions and Answers
+
+1. What is Java?
+Java is a high-level, object-oriented programming language.
+
+2. What is JVM?
+JVM (Java Virtual Machine) is responsible for running Java programs.
+
+3. What is JDK?
+JDK (Java Development Kit) provides tools to develop Java applications.
+
+4. What is JRE?
+JRE (Java Runtime Environment) provides libraries to run Java programs.
+
+5. What is OOP?
+OOP (Object-Oriented Programming) is a programming paradigm based on objects and classes.
+
+6. What is a Class?
+A class is a blueprint for creating objects.
+
+7. What is an Object?
+An object is an instance of a class.
+
+8. What is Inheritance?
+Inheritance allows one class to acquire properties of another class.
+
+9. What is Polymorphism?
+Polymorphism allows methods to behave differently based on input.
+
+10. What is Encapsulation?
+Encapsulation means wrapping data and methods together.
